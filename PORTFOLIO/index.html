@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Setti Balakrishna — Full-Stack Developer Portfolio</title>
+<meta name="description" content="Portfolio of Setti Balakrishna — Aspiring Full-Stack (MERN) Developer, AI & ML enthusiast. Open to internships & full-time roles." />
+<meta name="author" content="Setti Balakrishna" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#050505" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Setti Balakrishna — Full-Stack Developer" />
+<meta property="og:description" content="Aspiring Full-Stack (MERN) Developer and AI &amp; ML enthusiast, open to internships and full-time roles." />
+<meta property="og:url" content="https://your-domain.example/" />
+<meta property="og:image" content="https://your-domain.example/assets/og-image.jpg" />
+<meta property="og:image:alt" content="Balakrishna, MERN Stack Developer" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Setti Balakrishna — Full-Stack Developer" />
+<meta name="twitter:description" content="Aspiring Full-Stack (MERN) Developer and AI &amp; ML enthusiast, open to internships and full-time roles." />
+<meta name="twitter:image" content="https://your-domain.example/assets/og-image.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav">
+  <a href="#home" class="logo">SB<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#universe">Skills</a>
+    <a href="#journey">Journey</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact" class="pill">Hire me</a>
+  </nav>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☼</span><span>Light mode</span></button>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section id="home" class="hero">
+  <p class="eyebrow reveal">Welcome to my world</p>
+  <h1 class="giant" aria-label="Balakrishna">
+    <span data-depth="0.018">BALA</span><span data-depth="0.018">KRISHNA</span>
+  </h1>
+  <div class="hero-glow" data-depth="0.065">
+    <div class="halo" aria-hidden="true"></div>
+    <img class="hero-walking-video" src="assets/balakrishna-walking-cutout.webp" alt="Setti Balakrishna walking" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-meta">
+    <div class="reveal">
+      <small>Role</small>
+      <strong>Full-Stack Developer</strong>
+      <span>MERN · React · Node · AI/ML</span>
+    </div>
+    <div class="reveal">
+      <small>Location</small>
+      <strong>Visakhapatnam</strong>
+      <span>Andhra Pradesh, India</span>
+    </div>
+    <div class="reveal">
+      <small>Status</small>
+      <strong class="live"><i></i> Open to work</strong>
+      <span>Internships &amp; full-time</span>
+    </div>
+  </div>
+  <a href="#about" class="scroll">Scroll to explore <i></i></a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <div class="label reveal">01 / About</div>
+  <div class="about-grid">
+    <h2 class="reveal">Hi, I'm <em>Setti Balakrishna</em> 👋<br/>I turn ideas into working web apps.</h2>
+    <div class="about-text reveal">
+      <p>I'm an aspiring Full-Stack Developer passionate about building responsive, user-friendly web applications and solving real-world problems through technology.</p>
+      <p>I work with HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, Python and SQL. I enjoy building full-stack apps, working with REST APIs, managing databases and learning new technologies.</p>
+      <p>My background is in <b>B.Tech Civil Engineering</b> — and I switched lanes into software with the <b>AarohanAI Fellowship 2026</b> (MERN Stack with Artificial Intelligence). I speak Telugu and English.</p>
+      <a class="resume-button" href="assets/resume.pdf" download>↓ Download Resume</a>
+      <div class="stats">
+        <div><b data-count="4">0</b><span>Deployed projects</span></div>
+        <div><b data-count="15">0</b><span>Problems solved</span></div>
+        <div><b data-count="232">0</b><span>Career points</span></div>
+        <div><b data-count="6">0</b><span>Month fellowship</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY HIRE ME -->
+<section id="why-hire" class="section why-hire">
+  <div class="label reveal">02 / Why hire me</div>
+  <div class="why-hire-card reveal">
+    <h2>I bring a <em>builder's mindset</em>.</h2>
+    <p>I combine a problem-solving foundation in Civil Engineering with hands-on MERN and AI fellowship experience. I learn quickly, communicate clearly, and enjoy taking products from a thoughtful interface to working full-stack features.</p>
+  </div>
+</section>
+
+<!-- SKILLS UNIVERSE -->
+<section id="universe" class="section universe">
+  <div class="label reveal">03 / Skills</div>
+  <h2 class="center reveal">The <em>Tech</em> Universe</h2>
+  <div class="orbit-wrap" id="orbit">
+    <div class="orbit-core" role="img" aria-label="Portrait of Setti Balakrishna">
+      <img class="orbit-walking-video" src="assets/balakrishna-walking-cutout.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </div>
+    <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+    <!-- chips are positioned by script.js -->
+  </div>
+  <div class="skill-groups reveal">
+    <div><h4>Languages</h4><p>JavaScript · HTML5 · CSS3 · Python · SQL</p></div>
+    <div><h4>Frameworks</h4><p>React.js · Node.js · Express.js</p></div>
+    <div><h4>Tools &amp; Platforms</h4><p>MongoDB · VS Code · Git &amp; GitHub · Render · Antigravity</p></div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey" class="section journey">
+  <div class="label reveal">04 / Timeline</div>
+  <h2 class="center reveal">A Journey <em>Through Time</em></h2>
+  <div class="timeline">
+    <div class="line"></div>
+    <article class="tl reveal">
+      <time>2022</time>
+      <h3>Started B.Tech — Civil Engineering</h3>
+      <p>Chaitanya Engineering College (JNTUGV). Built a strong base in problem-solving and analytical thinking.</p>
+    </article>
+    <article class="tl reveal">
+      <time>2025</time>
+      <h3>Graduated with 69%</h3>
+      <p>Completed B.Tech and decided to pursue my real passion — software development.</p>
+    </article>
+    <article class="tl reveal">
+      <time>2026</time>
+      <h3>AarohanAI Fellowship</h3>
+      <p>Selected for a 6-month MERN Stack + AI fellowship by Fynityinnovations LLP with ITDA Paderu.</p>
+    </article>
+    <article class="tl reveal">
+      <time>Sep – Oct 2026</time>
+      <h3>Built apps that matter</h3>
+      <p>Shipped an accessibility companion app for the visually impaired, an oral-cancer screening platform and a student grade portal.</p>
+    </article>
+    <article class="tl reveal now">
+      <time>Now</time>
+      <h3>Open to opportunities</h3>
+      <p>Looking for internships &amp; full-time roles as a Full-Stack Developer.</p>
+    </article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section projects">
+  <div class="label reveal">05 / Work</div>
+  <h2 class="center reveal">Selected <em>Projects</em></h2>
+  <p class="center sub reveal">Drag the ring or use the arrows. Every card links to the live site and source code.</p>
+
+  <div class="stage" id="stage">
+    <div class="ring3d" id="ring3d">
+
+      <article class="card" style="--hue:18">
+        <div class="art"><span>👁️</span><em>Featured</em></div>
+        <h3>VisionAid — Companion App for the Visually Impaired</h3>
+        <p>Accessibility-focused web app with simplified navigation, clear information and assistive features so visually impaired people can interact with their surroundings more independently.</p>
+        <div class="tags"><i>React</i><i>Node</i><i>Express</i><i>MongoDB</i></div>
+        <div class="links">
+          <a href="https://companion-app-for-visually-impaired-n9tp.onrender.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/balakrishnasetti/companion-app-for-VISUALLY-IMPAIRED" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" style="--hue:350">
+        <div class="art"><span>🩺</span><em>AI · Health</em></div>
+        <h3>AAROGYA DRISHTI — Oral Cancer Detector</h3>
+        <p>AI-assisted oral health screening web platform that helps detect early signs of oral cancer.</p>
+        <div class="tags"><i>JavaScript</i><i>MERN</i><i>AI</i></div>
+        <div class="links">
+          <a href="https://aarogya-drishti-frontend-zw6s.onrender.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/balakrishnasetti/AAROGYA-DRISHTI" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" style="--hue:35">
+        <div class="art"><span>🎓</span><em>Education</em></div>
+        <h3>Student Grade Portal</h3>
+        <p>A user-friendly web app that lets students and teachers easily manage and view academic grades in one simple, organised platform.</p>
+        <div class="tags"><i>JavaScript</i><i>React</i><i>Node</i></div>
+        <div class="links">
+          <a href="https://student-grade-portal-frontend.onrender.com/" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/balakrishnasetti/student-grade-portal" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" style="--hue:8">
+        <div class="art"><span>🌿</span><em>MERN · ITDA</em></div>
+        <h3>MERN ITDA</h3>
+        <p>Full-stack MERN web application built during the AarohanAI Fellowship with ITDA Paderu.</p>
+        <div class="tags"><i>HTML</i><i>MERN</i><i>Fellowship</i></div>
+        <div class="links">
+          <a href="https://mern-itda.onrender.com" target="_blank" rel="noopener">Live ↗</a>
+          <a href="https://github.com/balakrishnasetti/ITDA" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" style="--hue:28">
+        <div class="art"><span>📦</span><em>Dashboard</em></div>
+        <h3>Inventory Manager</h3>
+        <p>A modern web app that helps businesses manage products, stock, sales and inventory operations from a single dashboard.</p>
+        <div class="tags"><i>JavaScript</i><i>Dashboard</i></div>
+        <div class="links">
+          <a href="https://github.com/balakrishnasetti/inventory-manager" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card" style="--hue:45">
+        <div class="art"><span>🏹</span><em>Website</em></div>
+        <h3>Alluri Sitharamaraju Website</h3>
+        <p>A web page about Alluri Sitharama Raju, the famous freedom fighter and tribal leader.</p>
+        <div class="tags"><i>HTML</i><i>CSS</i></div>
+        <div class="links">
+          <a href="https://github.com/balakrishnasetti/WEBSITE-OF-ALLURI-SITHARAMARAJU" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </article>
+
+    </div>
+    <button class="nav-btn prev" id="prev" aria-label="Previous project">←</button>
+    <button class="nav-btn next" id="next" aria-label="Next project">→</button>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section ach">
+  <div class="label reveal">06 / Recognition</div>
+  <div class="ach-card reveal">
+    <div class="badge">🏆</div>
+    <div>
+      <small>Hackathon · ITDA Paderu</small>
+      <h3>AAROHAN AI Fellowship 2026</h3>
+      <p>Selected for the AarohanAI Fellowship Program 2026, conducted by Fynityinnovations LLP in association with ITDA Paderu — a six-month skill development program focused on MERN Stack Development with Artificial Intelligence, with expert-led sessions, hands-on projects, assignments and assessments.</p>
+      <a href="https://lnkd.in/p/gDMag5EC" target="_blank" rel="noopener" class="pill">Learn more ↗</a>
+    </div>
+  </div>
+  <div class="edu reveal">
+    <small>Education</small>
+    <h3>B.Tech — Civil Engineering</h3>
+    <p>Chaitanya Engineering College · JNTUGV · Apr 2022 – Apr 2025 · 69%</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="label reveal">07 / Contact</div>
+  <h2 class="mega reveal">LET'S <em>WORK</em><br/>TOGETHER</h2>
+  <p class="center sub reveal">Open to internships &amp; full-time Full-Stack Developer roles.</p>
+  <div class="contact-links reveal">
+    <a href="mailto:balakrishnasetti2002@gmail.com">✉ balakrishnasetti2002@gmail.com</a>
+    <a href="https://www.linkedin.com/in/balakrishna-setti-359051434/" target="_blank" rel="noopener">in LinkedIn</a>
+    <a href="https://github.com/balakrishnasetti" target="_blank" rel="noopener">⌥ GitHub</a>
+  </div>
+  <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <div class="form-fields">
+      <label>Name<input name="name" type="text" autocomplete="name" required /></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+      <label class="message-field">Message<textarea name="message" rows="5" required></textarea></label>
+    </div>
+    <input type="hidden" name="_subject" value="Portfolio contact from Setti Balakrishna" />
+    <button class="resume-button form-submit" type="submit">Send message ↗</button>
+    <p class="form-note" id="form-status" role="status" aria-live="polite">Contact form setup required: replace YOUR_FORM_ID with your Formspree form ID.</p>
+  </form>
+  <footer>© <span id="year"></span> Setti Balakrishna</footer>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
