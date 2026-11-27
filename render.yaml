@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: bala
+    runtime: static
+    branch: main
+    rootDir: PORTFOLIO
+    buildCommand: echo "No build step required for this static site"
+    staticPublishPath: .
