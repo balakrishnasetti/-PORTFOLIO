@@ -115,7 +115,7 @@ h2.center,.center{text-align:center}
   background:rgba(20,8,5,.85);border:1px solid var(--line);backdrop-filter:blur(6px);box-shadow:0 0 22px rgba(255,90,31,.25);z-index:3;transition:border-color .2s,color .2s}
 .chip:hover{border-color:var(--gold);color:var(--gold)}
 .chip i{font-style:normal;margin-right:6px}
-.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:3vh}
+.skill-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin-top:3vh}
 .skill-groups div{border-top:1px solid var(--line);padding-top:16px}
 .skill-groups h4{font-family:var(--serif);font-weight:400;font-size:1.4rem;color:var(--gold);margin-bottom:6px}
 .skill-groups p{color:var(--mut);font-size:.9rem;line-height:1.6}
@@ -165,6 +165,12 @@ h2.center,.center{text-align:center}
 .edu{margin-top:28px;padding:28px 34px;border-left:2px solid var(--ember)}
 .edu p{margin:0}
 @media(max-width:700px){.ach-card{flex-direction:column;padding:22px}}
+.recognition-grid,.credential-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:24px}
+.recognition-card,.credential-card{border:1px solid var(--line);border-radius:18px;padding:24px;background:linear-gradient(145deg,#160a07,#080605)}
+.recognition-card small,.credential-card small{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.recognition-card h3,.credential-card h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;margin:10px 0}
+.recognition-card p{color:#bdb1aa;line-height:1.7;margin-bottom:18px}
+.credential-card{min-height:145px}
 
 /* CONTACT */
 .contact{text-align:center;padding-bottom:6vh}
@@ -192,6 +198,8 @@ html[data-theme="light"] .about-text p,html[data-theme="light"] .why-hire-card p
 html[data-theme="light"] .stats div{background:#ffffff80}
 html[data-theme="light"] .why-hire-card{background:radial-gradient(ellipse at 10% 0%,rgba(198,78,34,.13),transparent 58%),linear-gradient(145deg,#fffaf5,#f3e7dd)}
 html[data-theme="light"] .edu p{color:#57463d}
+html[data-theme="light"] .recognition-card,html[data-theme="light"] .credential-card{background:linear-gradient(145deg,#fffaf5,#f3e7dd)}
+html[data-theme="light"] .recognition-card p{color:#57463d}
 html[data-theme="light"] .contact-links a{background:#ffffff80}
 html[data-theme="light"] .contact-form{background:linear-gradient(145deg,#fffaf5,#f3e7dd)}
 html[data-theme="light"] .form-fields input,html[data-theme="light"] .form-fields textarea{background:#fff;color:var(--ink)}
